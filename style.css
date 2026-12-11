@@ -1,0 +1,97 @@
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    font-family: Arial, sans-serif;
+    color: #21451c;
+    background: linear-gradient(135deg, #ad9d0a 25%, #d8ed9c 52%, #225204 100%);
+}
+
+.oldalmenu {
+    position: fixed;
+    top: 0;
+    bottom: 0;
+    left: 0;
+    width: 110px;
+    padding: 20px 12px;
+    background: #245c32;
+}
+
+.oldalmenu[open] {
+    width: 220px;
+}
+
+.oldalmenu__toggle {
+    padding: 10px 12px;
+    border-radius: 6px;
+    color: #e8ffd7;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.oldalmenu__toggle:hover,
+.oldalmenu__toggle:focus-visible {
+    background: #367a38;
+}
+
+.oldalmenu__links {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    margin-top: 8px;
+}
+
+.oldalmenu__link {
+    display: block;
+    padding: 10px 16px;
+    border-radius: 6px;
+    color: #e8ffd7;
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.oldalmenu__link:hover,
+.oldalmenu__link:focus-visible,
+.oldalmenu__link--active {
+    background: #f3dc58;
+    color: #7df328;
+}
+
+main {
+    margin-left: 120px;
+    padding: 24px;
+    color: #21451c;
+}
+
+.hero {
+    min-height: 320px;
+    padding: 100px 24px;
+    text-align: center;
+    color: #5cdd4b;
+    background: linear-gradient(135deg, #f8e77b, #b6dc83);
+}
+
+main section:not(.hero) {
+    max-width: 1100px;
+    min-height: 240px;
+    margin: 0 auto;
+    padding: 64px 24px;
+}
+
+h1{
+    font-size: clamp(36px, 6vw, 80px);
+    font-weight: 700;
+    text-align: center;
+}
+p{
+    font-size: 20px;
+    line-height: 1.5;
+    text-align: center;
+}
